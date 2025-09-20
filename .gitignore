@@ -1,0 +1,16 @@
+# .gitignore
+
+# OS
+AppData/
+*.bin
+*.blb
+
+# VS Code
+.vscode/
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
